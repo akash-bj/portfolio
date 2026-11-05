@@ -42,7 +42,7 @@ export const projects = [
       { label: 'Tone / Summary / Reply', icon: 'MessageSquare' },
       { label: 'Agent Dashboard', icon: 'Monitor' }
     ],
-    github: null,
+    github: 'https://github.com/akash-bj/smartmail-springboot',
     liveDemo: null,
     color: '#00ff88'
   },
@@ -81,7 +81,7 @@ export const projects = [
       { label: 'Motor Control', icon: 'Settings' },
       { label: 'Firebase + Dashboard', icon: 'Monitor' }
     ],
-    github: null,
+    github: 'https://github.com/akash-bj/Smart-drowsiness-Detection-and-worker-behviour-monitoring-system',
     liveDemo: null,
     color: '#ff6b35'
   },
@@ -118,7 +118,7 @@ export const projects = [
       { label: 'Fan Activation', icon: 'Wind' },
       { label: 'Web Dashboard', icon: 'Monitor' }
     ],
-    github: null,
+    github: 'https://github.com/akash-bj/SENTINEL-AI',
     liveDemo: null,
     color: '#4ecdc4'
   },
