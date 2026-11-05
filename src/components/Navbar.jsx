@@ -72,7 +72,7 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a href="/resume.pdf" className="navbar__cta" target="_blank" rel="noopener noreferrer">
+            <a href="/UPD_RESUME.pdf" className="navbar__cta" download="UPD_RESUME.pdf">
               <Download size={14} style={{ display: 'inline', verticalAlign: 'middle', marginRight: '4px' }} />
               Resume
             </a>
@@ -120,10 +120,9 @@ export default function Navbar() {
               </motion.a>
             ))}
             <a
-              href="/resume.pdf"
+              href="/UPD_RESUME.pdf"
               className="btn btn--primary"
-              target="_blank"
-              rel="noopener noreferrer"
+              download="UPD_RESUME.pdf"
               onClick={() => setMobileOpen(false)}
             >
               <Download size={14} />
@@ -135,4 +134,3 @@ export default function Navbar() {
     </>
   );
 }
-

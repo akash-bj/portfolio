@@ -8,7 +8,7 @@ export default function Skills({ onOpenProject }) {
   const [selectedSkill, setSelectedSkill] = useState(skillCategories[1].skills[0]); // Default to 'Spring Boot'
 
   const relatedProjects = selectedSkill
-    ? projects.filter((p) => selectedSkill.projects.includes(p.id))
+    ? projects.filter((project) => selectedSkill.projects?.includes(project.id))
     : [];
 
   return (
@@ -153,4 +153,3 @@ export default function Skills({ onOpenProject }) {
     </section>
   );
 }
-

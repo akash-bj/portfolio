@@ -146,9 +146,8 @@ export default function Contact() {
               {copied ? 'Email Copied!' : 'Copy Email Address'}
             </button>
             <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/UPD_RESUME.pdf"
+              download="UPD_RESUME.pdf"
               className="btn btn--outline btn--lg"
             >
               <Download size={18} />

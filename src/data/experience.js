@@ -19,6 +19,13 @@ export const experience = [
 
 export const education = [
   {
+    id: 'thiagarajar',
+    institution: 'Thiagarajar Model Higher Secondary School',
+    degree: 'Higher Secondary',
+    year: '2023',
+    score: '87.5%'
+  },
+  {
     id: 'kln',
     institution: 'K.L.N. College of Engineering',
     degree: 'Bachelor of Engineering',
@@ -26,12 +33,5 @@ export const education = [
     duration: '2023 – May 2027',
     cgpa: '8.63 / 10.0',
     status: 'Final Year'
-  },
-  {
-    id: 'thiagarajar',
-    institution: 'Thiagarajar Model Higher Secondary School',
-    degree: 'Higher Secondary',
-    year: '2023',
-    score: '87.5%'
   }
 ];

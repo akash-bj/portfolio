@@ -207,9 +207,8 @@ export default function Hero() {
             <Button
               variant="outline"
               icon={Download}
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/UPD_RESUME.pdf"
+              download="UPD_RESUME.pdf"
             >
               Resume
             </Button>
@@ -271,4 +270,3 @@ export default function Hero() {
     </section>
   );
 }
-

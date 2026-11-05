@@ -12,6 +12,7 @@ const WELCOME_MESSAGE = [
 ];
 
 const QUICK_COMMANDS = ['help', 'about', 'skills', 'projects', 'experience', 'education', 'achievements', 'contact', 'clear'];
+const RESUME_PATH = '/UPD_RESUME.pdf';
 
 export default function Terminal({ onOpenProject }) {
   const [history, setHistory] = useState(WELCOME_MESSAGE);
@@ -26,6 +27,15 @@ export default function Terminal({ onOpenProject }) {
       terminalBodyRef.current.scrollTop = terminalBodyRef.current.scrollHeight;
     }
   }, [history]);
+
+  const downloadResume = () => {
+    const link = document.createElement('a');
+    link.href = RESUME_PATH;
+    link.download = 'UPD_RESUME.pdf';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+  };
 
   const executeCommand = (rawCmd) => {
     const trimmed = rawCmd.trim();
@@ -52,7 +62,7 @@ export default function Terminal({ onOpenProject }) {
   contact      - Contact info (Email, Phone, GitHub, LinkedIn, SkillRack)
   github       - Open GitHub profile (https://github.com/akash-bj)
   linkedin     - Open LinkedIn profile (https://linkedin.com/in/akash5552)
-  resume       - View resume (/resume.pdf)
+  resume       - Download resume (/UPD_RESUME.pdf)
   clear        - Clear the terminal screen`
         });
         break;
@@ -167,9 +177,9 @@ I bridge robust backend services with real-world applications — integrating Ge
       case 'resume':
         newHistory.push({
           type: 'output',
-          text: 'Opening Resume document: /resume.pdf'
+          text: 'Downloading Resume document: /UPD_RESUME.pdf'
         });
-        window.open('/resume.pdf', '_blank');
+        downloadResume();
         break;
 
       case 'clear':
@@ -295,4 +305,3 @@ I bridge robust backend services with real-world applications — integrating Ge
     </div>
   );
 }
-
