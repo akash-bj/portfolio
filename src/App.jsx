@@ -58,10 +58,12 @@ export default function App() {
       <Footer />
 
       {/* Case Study Modal */}
-      <ProjectModal
-        project={selectedProject}
-        onClose={handleCloseProject}
-      />
+      {selectedProject && (
+        <ProjectModal
+          project={selectedProject}
+          onClose={handleCloseProject}
+        />
+      )}
     </div>
   );
 }

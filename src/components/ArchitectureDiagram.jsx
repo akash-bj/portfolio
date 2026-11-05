@@ -385,3 +385,4 @@ export default function ArchitectureDiagram({ projectId, showResearch = true }) 
     </div>
   );
 }
+

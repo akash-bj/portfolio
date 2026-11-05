@@ -6,6 +6,8 @@ import ArchitectureDiagram from './ArchitectureDiagram';
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
+    if (!project) return;
+
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') onClose();
     };
@@ -15,7 +17,7 @@ export default function ProjectModal({ project, onClose }) {
       window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = 'unset';
     };
-  }, [onClose]);
+  }, [project, onClose]);
 
   if (!project) return null;
 

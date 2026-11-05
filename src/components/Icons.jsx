@@ -38,3 +38,4 @@ export function Linkedin({ size = 20, className, ...props }) {
     </svg>
   );
 }
+
