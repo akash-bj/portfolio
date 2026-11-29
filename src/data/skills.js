@@ -68,11 +68,17 @@ export const skillCategories = [
   },
   {
     id: 'tools',
-    title: 'Developer Tools',
+    title: 'Developer Tools & AI Platforms',
     skills: [
       { name: 'Git', projects: [] },
       { name: 'GitHub', projects: [] },
-      { name: 'VS Code', projects: [] }
+      { name: 'VS Code', projects: [] },
+      { name: 'Gemini API', projects: ['inboxai'] },
+      {
+        name: 'OpenRouter API',
+        projects: [],
+        description: 'AI model-routing API used in the SmartMail repository.'
+      }
     ]
   }
 ];

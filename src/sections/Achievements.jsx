@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FileText, BookOpen, Award, Sparkles, IndianRupee, ShieldCheck, ExternalLink } from 'lucide-react';
+import { FileText, BookOpen, Award, Sparkles, IndianRupee } from 'lucide-react';
 import { achievements } from '../data/achievements';
 
 const iconComponents = {
@@ -47,6 +47,15 @@ export default function Achievements() {
                     : 'var(--color-border)'
                 }}
               >
+                {item.image && (
+                  <img
+                    className="achievement-card__image"
+                    src={item.image}
+                    alt={item.imageAlt}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                )}
                 <div
                   className="achievement-card__icon"
                   style={{

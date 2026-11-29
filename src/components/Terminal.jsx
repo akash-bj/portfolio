@@ -71,7 +71,7 @@ export default function Terminal({ onOpenProject }) {
         newHistory.push({
           type: 'accent',
           text: `Akash B J — Java Backend Developer
-Location: Tamil Nadu, India | Education: K.L.N. College of Engineering (ECE, May 2027)`
+Location: Madurai | Education: K.L.N. College of Engineering (ECE, May 2027)`
         });
         newHistory.push({
           type: 'output',
@@ -151,7 +151,7 @@ I bridge robust backend services with real-world applications — integrating Ge
           text: `Contact & Profiles:
 - Email: bjakash2006@gmail.com
 - Phone: +91 8610321023
-- Location: Tamil Nadu, India
+- Location: Madurai
 - GitHub: https://github.com/akash-bj
 - LinkedIn: https://linkedin.com/in/akash5552
 - SkillRack Profile ID: 476758`

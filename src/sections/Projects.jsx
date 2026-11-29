@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, ExternalLink, Sparkles, Layers, Cpu, Shield, Zap } from 'lucide-react';
-import { Github } from '../components/Icons';
+import { ArrowRight } from 'lucide-react';
 import { projects, projectFilters } from '../data/projects';
 import ProjectCard from '../components/ProjectCard';
 import ArchitectureDiagram from '../components/ArchitectureDiagram';
@@ -46,6 +45,13 @@ export default function Projects({ onOpenModal }) {
                 overflow: 'hidden'
               }}
             >
+              <img
+                className="featured-project-card__image"
+                src={project.images[0].src}
+                alt={project.images[0].alt}
+                loading={idx === 0 ? 'eager' : 'lazy'}
+                decoding="async"
+              />
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px', marginBottom: '20px' }}>
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
@@ -56,7 +62,7 @@ export default function Projects({ onOpenModal }) {
                       textTransform: 'uppercase',
                       letterSpacing: '0.08em'
                     }}>
-                      PROJECT 0{idx + 1} // {project.category}
+                      PROJECT 0{idx + 1} · {project.category}
                     </span>
                     {project.status && (
                       <span style={{

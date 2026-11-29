@@ -4,7 +4,7 @@ export const experience = [
     type: 'internship',
     title: 'Full-Stack Developer Intern',
     company: 'RGreen Technologies',
-    location: 'Madurai, Tamil Nadu',
+    location: 'Madurai',
     duration: 'June 2026',
     description: 'Worked on MediaJungle, a client project.',
     details: [
@@ -31,7 +31,7 @@ export const education = [
     degree: 'Bachelor of Engineering',
     department: 'Electronics and Communication Engineering',
     duration: '2023 – May 2027',
-    cgpa: '8.63 / 10.0',
+    cgpa: '8.58 / 10.0',
     status: 'Final Year'
   }
 ];

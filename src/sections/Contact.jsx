@@ -49,8 +49,8 @@ export default function Contact() {
       action: 'Profile 476758'
     },
     {
-      label: 'Primary Location',
-      value: 'Tamil Nadu, India',
+      label: 'Location',
+      value: 'Madurai',
       href: null,
       icon: MapPin,
       action: 'Available for Relocation'

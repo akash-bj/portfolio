@@ -1,9 +1,37 @@
+import inboxDashboardImage from '../../images/mail1.jpeg';
+import inboxTriageImage from '../../images/mail2.jpeg';
+import inboxReplyImage from '../../images/mail3.jpeg';
+import workerDashboardImage from '../../images/Screenshot from 2026-11-28 19-29-13.png';
+import grainSetupImage from '../../images/Pasted image (5).png';
+import grainDashboardImage from '../../images/Pasted image (3).png';
+import grainAnalyticsImage from '../../images/Pasted image (2).png';
+import grainModelImage from '../../images/Pasted image (4).png';
+import grainBenchImage from '../../images/Pasted image.png';
+import poultryUploadImage from '../../images/Screenshot from 2026-11-28 21-05-12.png';
+import poultryReportImage from '../../images/Screenshot from 2026-11-28 21-07-18.png';
+import poultryHistoryImage from '../../images/Screenshot from 2026-11-28 21-07-26.png';
+import poultryDashboardImage from '../../images/Screenshot from 2026-11-28 21-07-35.png';
+import poultrySensorsImage from '../../images/Screenshot from 2026-11-28 21-07-41.png';
+import foodDashboardImage from '../../images/Screenshot from 2026-11-28 20-56-21.png';
+import foodOrderImage from '../../images/Screenshot from 2026-11-28 20-56-28.png';
+import foodQrImage from '../../images/Screenshot from 2026-11-28 20-56-54.png';
+import foodHistoryImage from '../../images/Screenshot from 2026-11-28 20-57-01.png';
+import formsDashboardImage from '../../images/form1.jpeg';
+import formsLoginImage from '../../images/form.jpeg';
+import formsRequestImage from '../../images/form2.jpeg';
+import formsApprovalImage from '../../images/form3.jpeg';
+
 export const projects = [
   {
     id: 'inboxai',
     title: 'InboxAI',
     subtitle: 'Intelligent Email Triage Dashboard',
     category: 'Java Backend / AI Integration',
+    images: [
+      { src: inboxDashboardImage, alt: 'InboxAI email triage dashboard with analyzed messages' },
+      { src: inboxTriageImage, alt: 'InboxAI email analysis and suggested response' },
+      { src: inboxReplyImage, alt: 'InboxAI assistant showing a generated email reply' }
+    ],
     priority: 1,
     featured: true,
     status: 'Completed',
@@ -51,6 +79,9 @@ export const projects = [
     title: 'Worker Drowsiness Detection System',
     subtitle: 'Industrial Worker Safety Wearable',
     category: 'IoT / Embedded Systems',
+    images: [
+      { src: workerDashboardImage, alt: 'Live worker drowsiness monitoring dashboard with sensor readings' }
+    ],
     priority: 2,
     featured: true,
     status: 'Patent Filed',
@@ -90,6 +121,13 @@ export const projects = [
     title: 'Sentinel-AI',
     subtitle: 'Smart Grain Silo Monitoring System',
     category: 'IoT / Machine Learning / Research',
+    images: [
+      { src: grainSetupImage, alt: 'Sentinel-AI grain silo test-bed, sensors, ventilation fan, and dashboard' },
+      { src: grainDashboardImage, alt: 'Sentinel-AI live grain storage monitoring dashboard' },
+      { src: grainAnalyticsImage, alt: 'Sentinel-AI sensor analytics and historical trends' },
+      { src: grainModelImage, alt: 'Sentinel-AI Random Forest condensation prediction evaluation' },
+      { src: grainBenchImage, alt: 'Sentinel-AI monitoring setup connected to its web dashboard' }
+    ],
     priority: 3,
     featured: true,
     status: 'Published',
@@ -127,6 +165,13 @@ export const projects = [
     title: 'Poultry Disease Classification',
     subtitle: 'AI-Powered Image Classification',
     category: 'AI / Computer Vision',
+    images: [
+      { src: poultryDashboardImage, alt: 'Poultry Monitor live farm dashboard' },
+      { src: poultryReportImage, alt: 'Poultry disease classification result with confidence scores' },
+      { src: poultryUploadImage, alt: 'Poultry Monitor image upload and disease detection screen' },
+      { src: poultryHistoryImage, alt: 'Poultry Monitor disease analysis history' },
+      { src: poultrySensorsImage, alt: 'Poultry Monitor sensor readings and history' }
+    ],
     priority: 4,
     featured: false,
     status: 'Completed',
@@ -155,6 +200,12 @@ export const projects = [
     title: 'Automated Food Dispenser',
     subtitle: 'Full Stack + Payment + Hardware',
     category: 'Full Stack / Payment Integration',
+    images: [
+      { src: foodDashboardImage, alt: 'Food dispenser user dashboard and recent orders' },
+      { src: foodOrderImage, alt: 'Food dispenser order form with menu and pricing' },
+      { src: foodQrImage, alt: 'Food dispenser order confirmation with payment QR code' },
+      { src: foodHistoryImage, alt: 'Food dispenser confirmed order history' }
+    ],
     priority: 5,
     featured: false,
     status: 'Completed',
@@ -192,6 +243,12 @@ export const projects = [
     title: 'College Digital Forms',
     subtitle: 'Multi-Role Approval System',
     category: 'Full Stack Web Development',
+    images: [
+      { src: formsDashboardImage, alt: 'Digital Forms student portal with OD, leave, and gate pass requests' },
+      { src: formsLoginImage, alt: 'Digital Forms system sign-in screen' },
+      { src: formsRequestImage, alt: 'Digital Forms request form with faculty selection and approval routing' },
+      { src: formsApprovalImage, alt: 'Digital Forms faculty portal showing a pending approval' }
+    ],
     priority: 6,
     featured: false,
     status: 'Completed',

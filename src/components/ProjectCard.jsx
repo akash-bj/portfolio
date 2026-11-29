@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ExternalLink, ArrowRight, Layers, Cpu, Award } from 'lucide-react';
+import { ExternalLink, ArrowRight } from 'lucide-react';
 import { Github } from './Icons';
 
 export default function ProjectCard({ project, onOpenModal }) {
@@ -11,24 +11,14 @@ export default function ProjectCard({ project, onOpenModal }) {
       onClick={() => onOpenModal(project)}
     >
       <div className="project-card__visual">
+        <img
+          className="project-card__image"
+          src={project.images[0].src}
+          alt={project.images[0].alt}
+          loading="lazy"
+          decoding="async"
+        />
         <div className="project-card__category">{project.category}</div>
-        
-        {/* Abstract visual graphic for the project */}
-        <div className="project-card__visual-inner">
-          <svg viewBox="0 0 200 120" style={{ width: '80%', height: '80%', opacity: 0.85 }} aria-hidden="true">
-            <rect x="10" y="10" width="180" height="100" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
-            <circle cx="40" cy="35" r="14" fill="rgba(0,255,136,0.12)" stroke="var(--color-accent)" strokeWidth="1.5" />
-            <circle cx="100" cy="65" r="18" fill="rgba(0,255,136,0.08)" stroke="var(--color-accent)" strokeWidth="1" strokeDasharray="3 3" />
-            <circle cx="160" cy="45" r="12" fill="rgba(0,255,136,0.15)" stroke="var(--color-accent)" strokeWidth="1.5" />
-            
-            <line x1="54" y1="40" x2="84" y2="58" stroke="var(--color-accent)" strokeWidth="1.2" strokeOpacity="0.4" />
-            <line x1="118" y1="62" x2="148" y2="48" stroke="var(--color-accent)" strokeWidth="1.2" strokeOpacity="0.4" />
-            
-            <text x="100" y="102" textAnchor="middle" fill="var(--color-text-muted)" fontSize="9" fontFamily="var(--font-mono)">
-              SYS-ID: {project.id.toUpperCase()}
-            </text>
-          </svg>
-        </div>
 
         {project.status && (
           <div style={{

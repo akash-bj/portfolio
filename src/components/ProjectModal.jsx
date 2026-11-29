@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, ExternalLink, CheckCircle2, AlertCircle, Cpu, Layers, GitBranch, Shield, Zap } from 'lucide-react';
+import { X, ExternalLink, CheckCircle2, AlertCircle, Cpu, GitBranch, Shield, Zap } from 'lucide-react';
 import { Github } from './Icons';
 import ArchitectureDiagram from './ArchitectureDiagram';
 
@@ -69,6 +69,15 @@ export default function ProjectModal({ project, onClose }) {
           </div>
 
           <div className="modal__body">
+            <div className="project-gallery" aria-label={`${project.title} project images`}>
+              {project.images.map((image) => (
+                <figure className="project-gallery__item" key={image.src}>
+                  <img src={image.src} alt={image.alt} loading="lazy" decoding="async" />
+                  <figcaption>{image.alt}</figcaption>
+                </figure>
+              ))}
+            </div>
+
             {/* The Problem Statement */}
             <div className="modal__section">
               <h4 className="modal__section-title">The Engineering Problem</h4>

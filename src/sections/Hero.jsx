@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Download, ArrowDown, MapPin, GraduationCap, Calendar, Award } from 'lucide-react';
 import { Github, Linkedin } from '../components/Icons';
@@ -207,8 +207,8 @@ export default function Hero() {
             <Button
               variant="outline"
               icon={Download}
-              href="/UPD_RESUME.pdf"
-              download="UPD_RESUME.pdf"
+              href="/akash_resume.pdf"
+              download="Akash_Resume.pdf"
             >
               Resume
             </Button>
@@ -225,11 +225,11 @@ export default function Hero() {
             </div>
             <div className="hero__info-item">
               <Award size={14} />
-              <span>CGPA 8.63</span>
+              <span>CGPA 8.58</span>
             </div>
             <div className="hero__info-item">
               <MapPin size={14} />
-              <span>Tamil Nadu, India</span>
+              <span>Madurai</span>
             </div>
           </div>
         </motion.div>

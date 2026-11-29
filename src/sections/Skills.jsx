@@ -1,6 +1,5 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Code, Database, Server, Brain, Cpu, Terminal, ArrowRight, Layers, Sparkles } from 'lucide-react';
+import { ArrowRight, Sparkles } from 'lucide-react';
 import { skillCategories } from '../data/skills';
 import { projects } from '../data/projects';
 
@@ -85,7 +84,7 @@ export default function Skills({ onOpenProject }) {
               <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.5, marginBottom: '20px' }}>
                 {selectedSkill && selectedSkill.projects.length > 0
                   ? `Applied in ${selectedSkill.projects.length} distinct system architecture${selectedSkill.projects.length > 1 ? 's' : ''}:`
-                  : 'Core foundational tool utilized across development workflows and version control.'}
+                  : selectedSkill?.description || 'Used throughout my software development workflow.'}
               </p>
 
               {relatedProjects.length > 0 ? (
@@ -132,7 +131,7 @@ export default function Skills({ onOpenProject }) {
                   color: 'var(--color-text-muted)',
                   border: '1px solid var(--color-border)'
                 }}>
-                  Developer tool used continuously across all local code development, branching, and repository hosting.
+                  {selectedSkill?.description || 'Foundational developer tool used across my coding workflow.'}
                 </div>
               )}
 
