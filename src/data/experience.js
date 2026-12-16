@@ -6,12 +6,10 @@ export const experience = [
     company: 'RGreen Technologies',
     location: 'Madurai',
     duration: 'June 2026',
-    description: 'Worked on MediaJungle, a client project.',
+    description: 'Developed a blog management system for MediaJungle using PHP and MySQL.',
     details: [
-      'The client needed a simpler way for non-technical content teams to publish blog posts without depending on developers for every update.',
-      'Developed an admin interface allowing users to upload HTML-formatted blog content.',
-      'The uploaded content renders automatically as live blog posts on the website.',
-      'This removed the manual publishing bottleneck and allowed content teams to manage updates independently.'
+      'Created an admin panel for staff to publish and manage blog content.',
+      'Enabled content updates without modifying the website code.'
     ],
     project: 'MediaJungle'
   }

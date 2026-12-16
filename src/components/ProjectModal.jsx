@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, ExternalLink, CheckCircle2, AlertCircle, Cpu, GitBranch, Shield, Zap } from 'lucide-react';
+import { X, ExternalLink, CheckCircle2, AlertCircle, Cpu, Shield, Zap } from 'lucide-react';
 import { Github } from './Icons';
 import ArchitectureDiagram from './ArchitectureDiagram';
 
@@ -87,7 +87,7 @@ export default function ProjectModal({ project, onClose }) {
             {/* Architecture Flow & Diagram */}
             <div className="modal__section">
               <h4 className="modal__section-title">System Architecture &amp; Dataflow</h4>
-              <ArchitectureDiagram projectId={project.id} showResearch={true} />
+              <ArchitectureDiagram projectId={project.id} />
             </div>
 
             {/* Technical Implementation */}
@@ -125,37 +125,6 @@ export default function ProjectModal({ project, onClose }) {
                       {hw}
                     </span>
                   ))}
-                </div>
-              </div>
-            )}
-
-            {/* Research Extension for InboxAI */}
-            {project.researchExtension && (
-              <div className="modal__section" style={{
-                background: 'rgba(255, 170, 0, 0.03)',
-                border: '1px solid rgba(255, 170, 0, 0.2)',
-                borderRadius: '8px',
-                padding: '16px'
-              }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-                  <GitBranch size={18} color="var(--color-warning)" />
-                  <h4 style={{ margin: 0, fontSize: '0.9rem', color: 'var(--color-warning)', fontFamily: 'var(--font-mono)' }}>
-                    RESEARCH DIRECTION / PLANNED EXTENSION (NOT YET IN PRODUCTION)
-                  </h4>
-                </div>
-                <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginBottom: '10px', lineHeight: 1.5 }}>
-                  {project.researchExtension.description}
-                </p>
-                <div style={{ fontSize: '0.8rem', color: 'var(--color-text-secondary)', marginBottom: '8px' }}>
-                  <strong>Key Pipeline Enhancements:</strong>
-                  <ul style={{ paddingLeft: '18px', marginTop: '4px' }}>
-                    {project.researchExtension.features.map((f, i) => (
-                      <li key={i}>{f}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-                  <strong>Evaluation Dataset:</strong> {project.researchExtension.dataset} | <strong>Target Metrics:</strong> {project.researchExtension.metrics.join(', ')}
                 </div>
               </div>
             )}

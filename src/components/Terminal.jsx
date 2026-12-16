@@ -12,7 +12,7 @@ const WELCOME_MESSAGE = [
 ];
 
 const QUICK_COMMANDS = ['help', 'about', 'skills', 'projects', 'experience', 'education', 'achievements', 'contact', 'clear'];
-const RESUME_PATH = '/UPD_RESUME.pdf';
+const RESUME_PATH = '/akash_resume.pdf';
 
 export default function Terminal({ onOpenProject }) {
   const [history, setHistory] = useState(WELCOME_MESSAGE);
@@ -31,7 +31,7 @@ export default function Terminal({ onOpenProject }) {
   const downloadResume = () => {
     const link = document.createElement('a');
     link.href = RESUME_PATH;
-    link.download = 'UPD_RESUME.pdf';
+    link.download = 'Akash_B_J_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -53,7 +53,7 @@ export default function Terminal({ onOpenProject }) {
           type: 'output',
           text: `Available commands:
   help         - Display this help manual
-  about        - Overview of background, specialization & career goals
+  about       - Overview of background, specialization & career goals
   skills       - View categorized technical competencies
   projects     - List all 6 engineering projects
   experience   - Professional software internship details
@@ -62,7 +62,7 @@ export default function Terminal({ onOpenProject }) {
   contact      - Contact info (Email, Phone, GitHub, LinkedIn, SkillRack)
   github       - Open GitHub profile (https://github.com/akash-bj)
   linkedin     - Open LinkedIn profile (https://linkedin.com/in/akash5552)
-  resume       - Download resume (/UPD_RESUME.pdf)
+  resume       - Download resume (/akash_resume.pdf)
   clear        - Clear the terminal screen`
         });
         break;
@@ -70,13 +70,13 @@ export default function Terminal({ onOpenProject }) {
       case 'about':
         newHistory.push({
           type: 'accent',
-          text: `Akash B J — Java Backend Developer
-Location: Madurai | Education: K.L.N. College of Engineering (ECE, May 2027)`
+          text: `Akash B J — Software Developer / AI Engineer
+Location: Tamil Nadu, India | Education: K.L.N. College of Engineering (ECE, May 2027)`
         });
         newHistory.push({
           type: 'output',
-          text: `I am an engineering student specializing in Java backend development, Spring Boot, Hibernate/JPA, and relational database systems.
-I bridge robust backend services with real-world applications — integrating Gemini LLM APIs, building OAuth 2.0 pipelines, and integrating physical hardware via MQTT.`
+          text: `I am a final-year ECE student focused on software development and AI, with hands-on experience in Java, Spring Boot, Python, and MySQL.
+I build AI-enabled applications using RAG, GraphRAG, and CrewAI, alongside IoT systems connected over MQTT.`
         });
         break;
 
@@ -151,10 +151,10 @@ I bridge robust backend services with real-world applications — integrating Ge
           text: `Contact & Profiles:
 - Email: bjakash2006@gmail.com
 - Phone: +91 8610321023
-- Location: Madurai
+- Location: Tamil Nadu, India
 - GitHub: https://github.com/akash-bj
 - LinkedIn: https://linkedin.com/in/akash5552
-- SkillRack Profile ID: 476758`
+- SkillRack: 800+ problems solved | Profile ID: 476758`
         });
         break;
 
@@ -177,7 +177,7 @@ I bridge robust backend services with real-world applications — integrating Ge
       case 'resume':
         newHistory.push({
           type: 'output',
-          text: 'Downloading Resume document: /UPD_RESUME.pdf'
+          text: 'Downloading Resume document: /akash_resume.pdf'
         });
         downloadResume();
         break;

@@ -43,11 +43,11 @@ export const achievements = [
     id: 'nptel-iot',
     type: 'certification',
     title: 'NPTEL — IoT 4.0',
-    subtitle: 'Introduction to Industry 4.0 and Industrial Internet of Things',
+    subtitle: 'IoT 4.0',
     image: iot4CertificateImage,
-    imageAlt: 'NPTEL Elite certificate for Introduction to Industry 4.0 and Industrial Internet of Things from IIT Kharagpur',
-    description: 'Completed the IoT 4.0 certification course through NPTEL.',
-    meta: 'IIT Kharagpur — Elite',
+    imageAlt: 'NPTEL certificate for IoT 4.0 from IIT Kharagpur',
+    description: 'Completed the IoT 4.0 course through NPTEL.',
+    meta: 'IIT Kharagpur',
     icon: 'Award'
   },
   {
@@ -56,19 +56,10 @@ export const achievements = [
     title: 'NPTEL — Data Analytics with Python',
     subtitle: 'Data Analytics with Python',
     image: pythonAnalyticsCertificateImage,
-    imageAlt: 'NPTEL Elite certificate for Data Analytics with Python from IIT Roorkee',
+    imageAlt: 'NPTEL certificate for Data Analytics with Python from IIT Kharagpur',
     description: 'Completed the Data Analytics with Python certification course through NPTEL.',
-    meta: 'IIT Roorkee — Elite',
+    meta: 'IIT Kharagpur',
     icon: 'Award'
-  },
-  {
-    id: 'genai-workshop',
-    type: 'certification',
-    title: 'Generative AI Workshop',
-    subtitle: 'RAM Academy',
-    description: 'Completed a Generative AI workshop conducted by RAM Academy.',
-    meta: 'RAM Academy',
-    icon: 'Sparkles'
   },
   {
     id: 'funding',
@@ -78,5 +69,14 @@ export const achievements = [
     description: 'Received seed funding for the Worker Drowsiness Detection project from the college Innovation Promotion Cell.',
     meta: '₹8,500',
     icon: 'IndianRupee'
+  },
+  {
+    id: 'skillrack',
+    type: 'achievement',
+    title: 'Problem Solving',
+    subtitle: '800+ problems solved',
+    description: 'Solved more than 800 problems using Java, Python, and SQL.',
+    meta: 'SkillRack Profile ID: 476758',
+    icon: 'Award'
   }
 ];

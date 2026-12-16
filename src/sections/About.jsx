@@ -15,8 +15,8 @@ export default function About() {
     },
     {
       icon: Brain,
-      title: 'Practical AI Integration',
-      text: 'Integrating LLM workflows (Gemini API) and deep learning models into backend pipelines for triage, summarization, and inference.'
+      title: 'Generative & Agentic AI',
+      text: 'Building LLM workflows with RAG, GraphRAG, embeddings, vector search, LangChain, and CrewAI.'
     },
     {
       icon: Cpu,
@@ -53,11 +53,11 @@ export default function About() {
             </p>
 
             <p>
-              Beyond traditional CRUD services, I thrive on building <strong>complete end-to-end systems</strong>. Whether that involves integrating Google Gemini LLM pipelines for automatic email triage, synthesizing sensor datasets for predictive machine learning models, or orchestrating sub-second emergency machinery cutoff protocols over MQTT, I build solutions that connect software with physical operations.
+              Beyond traditional CRUD services, I build <strong>end-to-end AI and software systems</strong>. My SmartMail project combines email workflows with GraphRAG and a multi-agent CrewAI service, while my IoT projects apply machine learning and MQTT-connected hardware to real-world monitoring and safety.
             </p>
 
             <p>
-              I have verified this mindset through real-world execution: developing production admin interfaces during a full-stack internship, filing an industrial safety patent (<strong>IN202641103368</strong>) after visiting 15 manufacturing units, and publishing research at national conferences.
+              I have applied this approach during a full-stack internship at RGreen Technologies, through an industrial safety patent application (<strong>IN202641103368</strong>) developed after visiting 15 manufacturing units, and in research published at a national conference.
             </p>
 
             <div style={{
@@ -77,7 +77,7 @@ export default function About() {
                   CAREER TARGET
                 </div>
                 <div style={{ fontWeight: 600, color: '#fff', fontSize: '1rem', marginTop: '2px' }}>
-                  Java Backend Developer / Software Engineer
+                  Software Developer / AI Engineer
                 </div>
               </div>
               <a

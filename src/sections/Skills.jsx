@@ -15,7 +15,7 @@ export default function Skills({ onOpenProject }) {
       <div className="container">
         <div className="section__header">
           <div className="section__label">SECTION 07 — TECHNICAL COMPETENCIES</div>
-          <h2 className="section__title">Backend &amp; Systems Specialization</h2>
+          <h2 className="section__title">Software, AI &amp; Systems Skills</h2>
           <p className="section__description">
             Transparent breakdown of technical capabilities. Select any skill to view verified implementations across real-world systems.
           </p>

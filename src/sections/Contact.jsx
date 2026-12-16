@@ -50,7 +50,7 @@ export default function Contact() {
     },
     {
       label: 'Location',
-      value: 'Madurai',
+      value: 'Tamil Nadu, India',
       href: null,
       icon: MapPin,
       action: 'Available for Relocation'
@@ -64,7 +64,7 @@ export default function Contact() {
           <div className="section__label">SECTION 11 — DIRECT CONTACT &amp; PROFILES</div>
           <h2 className="section__title">Initiate Collaboration</h2>
           <p className="section__description">
-            Looking for a Java Backend Developer or software engineering contributor? Reach out through any channel below.
+            Looking for a Software Developer or AI Engineer opportunity? Reach out through any channel below.
           </p>
         </div>
 
@@ -146,8 +146,8 @@ export default function Contact() {
               {copied ? 'Email Copied!' : 'Copy Email Address'}
             </button>
             <a
-              href="/UPD_RESUME.pdf"
-              download="UPD_RESUME.pdf"
+              href="/akash_resume.pdf"
+              download="Akash_B_J_Resume.pdf"
               className="btn btn--outline btn--lg"
             >
               <Download size={18} />

@@ -15,16 +15,17 @@ const iconMap = {
   CreditCard, QrCode, Scan, Package, User, UserCheck
 };
 
-export default function ArchitectureDiagram({ projectId, showResearch = true }) {
+export default function ArchitectureDiagram({ projectId }) {
   const [activeStep, setActiveStep] = useState(0);
 
   // Dedicated custom flows for each project
   if (projectId === 'inboxai') {
     const steps = [
-      { id: 1, title: 'Zoho Mail Ingestion', icon: Mail, tag: 'OAuth 2.0', desc: 'Secure token exchange via OAuth 2.0 to ingest raw incoming support emails via REST API.' },
-      { id: 2, title: 'Spring Boot Backend', icon: Database, tag: 'Java + Hibernate', desc: 'JPA entity mapping, persistence through Spring Data JpaRepository into MySQL relational tables.' },
-      { id: 3, title: 'Gemini LLM Processing', icon: Brain, tag: 'REST AI Pipeline', desc: 'Zero-shot prompt chain parses email content for tone classification, summarization, and draft replies.' },
-      { id: 4, title: 'Agent Triage UI', icon: Monitor, tag: 'Thymeleaf Dashboard', desc: 'Support agents review categorized sentiment, AI summaries, and suggested replies before opening emails.' }
+      { id: 1, title: 'Zoho Mail', icon: Mail, tag: 'OAuth 2.0', desc: 'Spring exchanges OAuth credentials, refreshes access tokens as needed, and imports mailbox messages.' },
+      { id: 2, title: 'Spring Boot', icon: Database, tag: 'Java + MySQL', desc: 'The backend stores source messages and triage data in MySQL, and supports Zoho sync and CSV ingestion.' },
+      { id: 3, title: 'Neo4j Retrieval', icon: GitBranch, tag: 'GraphRAG + Vectors', desc: 'When graph features are enabled, messages are embedded and connected to people, threads, topics, tasks, and meetings for retrieval.' },
+      { id: 4, title: 'CrewAI Sidecar', icon: Brain, tag: 'Python + FastAPI', desc: 'Four agents handle triage, graph research, reply drafting, and tone review; validated failures can fall back to Java generation.' },
+      { id: 5, title: 'Email Workspace', icon: Monitor, tag: 'React + Spring', desc: 'Users inspect messages and source citations, ask mailbox questions, and review or copy reply drafts. Mail is not sent by the workflow.' }
     ];
 
     return (
@@ -98,26 +99,6 @@ export default function ArchitectureDiagram({ projectId, showResearch = true }) 
             </div>
           </div>
 
-          {/* Separate Research Extension Branch clearly labeled */}
-          {showResearch && (
-            <div style={{
-              marginTop: '16px',
-              padding: '12px 16px',
-              background: 'rgba(255, 170, 0, 0.04)',
-              borderRadius: '6px',
-              border: '1px dashed rgba(255, 170, 0, 0.3)'
-            }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '6px' }}>
-                <GitBranch size={16} color="var(--color-warning)" />
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-warning)', fontFamily: 'var(--font-mono)' }}>
-                  RESEARCH / PLANNED EXTENSION (STAGE: IN DEVELOPMENT)
-                </span>
-              </div>
-              <p style={{ fontSize: '0.8rem', color: 'var(--color-text-secondary)', margin: 0 }}>
-                Hybrid BM25 keyword retrieval + vector retrieval using Apache Lucene and Gemini Embeddings. Grounding replies against Bitext dataset (26,872 Q&amp;A pairs) with confidence gating.
-              </p>
-            </div>
-          )}
         </div>
       </div>
     );

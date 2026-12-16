@@ -129,7 +129,7 @@ export default function Projects({ onOpenModal }) {
 
               {/* Interactive Architecture Flow directly inside the card */}
               <div style={{ marginBottom: '24px' }}>
-                <ArchitectureDiagram projectId={project.id} showResearch={false} />
+                <ArchitectureDiagram projectId={project.id} />
               </div>
 
               {/* Tech Stack Chips */}

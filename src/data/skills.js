@@ -5,22 +5,18 @@ export const skillCategories = [
     skills: [
       { name: 'Java', projects: ['inboxai'] },
       { name: 'Python', projects: ['drowsiness-detection', 'sentinel-ai', 'poultry-classification', 'food-dispenser', 'college-form'] },
-      { name: 'SQL', projects: ['inboxai'] },
-      { name: 'JavaScript', projects: ['food-dispenser', 'college-form'] }
+      { name: 'SQL', projects: ['inboxai'] }
     ]
   },
   {
-    id: 'java-backend',
-    title: 'Java Backend Development',
+    id: 'backend',
+    title: 'Backend Technologies',
     skills: [
       { name: 'Spring Boot', projects: ['inboxai'] },
       { name: 'Hibernate ORM', projects: ['inboxai'] },
       { name: 'JPA', projects: ['inboxai'] },
-      { name: 'Spring Data JPA', projects: ['inboxai'] },
       { name: 'REST APIs', projects: ['inboxai'] },
-      { name: 'JpaRepository', projects: ['inboxai'] },
-      { name: 'Entity Mapping', projects: ['inboxai'] },
-      { name: 'Database Integration', projects: ['inboxai'] }
+      { name: 'Pydantic', projects: ['inboxai'] }
     ]
   },
   {
@@ -28,19 +24,25 @@ export const skillCategories = [
     title: 'Databases',
     skills: [
       { name: 'MySQL', projects: ['inboxai'] },
+      { name: 'Neo4j', projects: ['inboxai'] },
       { name: 'Firebase Firestore', projects: ['food-dispenser', 'college-form'] },
       { name: 'Firebase Realtime Database', projects: ['drowsiness-detection'] }
     ]
   },
   {
-    id: 'ai-ml',
-    title: 'AI / Machine Learning',
+    id: 'generative-ai',
+    title: 'Generative & Agentic AI',
     skills: [
-      { name: 'Gemini API', projects: ['inboxai'] },
+      { name: 'LLM Integration', projects: ['inboxai'] },
+      { name: 'LangChain', projects: [] },
+      { name: 'CrewAI', projects: ['inboxai'] },
+      { name: 'RAG', projects: ['inboxai'] },
+      { name: 'GraphRAG', projects: ['inboxai'] },
+      { name: 'Embeddings', projects: ['inboxai'] },
+      { name: 'Vector Search', projects: ['inboxai'] },
       { name: 'MobileNetV2', projects: ['poultry-classification'] },
       { name: 'Random Forest', projects: ['sentinel-ai'] },
-      { name: 'Image Classification', projects: ['poultry-classification'] },
-      { name: 'LLM Integration', projects: ['inboxai'] }
+      { name: 'Image Classification', projects: ['poultry-classification'] }
     ]
   },
   {
@@ -50,7 +52,6 @@ export const skillCategories = [
       { name: 'HTML5', projects: ['food-dispenser', 'college-form'] },
       { name: 'CSS3', projects: ['food-dispenser', 'college-form'] },
       { name: 'JavaScript', projects: ['food-dispenser', 'college-form'] },
-      { name: 'Thymeleaf', projects: ['inboxai'] },
       { name: 'Flask', projects: ['drowsiness-detection', 'sentinel-ai', 'food-dispenser', 'college-form'] },
       { name: 'Jinja Templates', projects: ['food-dispenser'] }
     ]
@@ -72,13 +73,7 @@ export const skillCategories = [
     skills: [
       { name: 'Git', projects: [] },
       { name: 'GitHub', projects: [] },
-      { name: 'VS Code', projects: [] },
-      { name: 'Gemini API', projects: ['inboxai'] },
-      {
-        name: 'OpenRouter API',
-        projects: [],
-        description: 'AI model-routing API used in the SmartMail repository.'
-      }
+      { name: 'Docker', projects: [] }
     ]
   }
 ];

@@ -7,8 +7,8 @@ import Button from '../components/Button';
 const rotatingTexts = [
   'Java Backend Developer',
   'Spring Boot Engineer',
-  'REST API Builder',
-  'AI Integration Developer',
+  'Software Developer',
+  'AI Engineer',
   'IoT Systems Builder',
 ];
 
@@ -181,8 +181,8 @@ export default function Hero() {
           </div>
 
           <p className="hero__description">
-            I build backend systems, intelligent applications and practical solutions to real-world problems.
-            Specializing in Java, Spring Boot, Hibernate & JPA, MySQL, and AI integration.
+            I build backend systems and AI-powered applications with Java, Spring Boot, Python, and agentic AI.
+            My work spans GraphRAG email workflows and IoT systems.
           </p>
 
           <div className="hero__actions">
@@ -229,7 +229,7 @@ export default function Hero() {
             </div>
             <div className="hero__info-item">
               <MapPin size={14} />
-              <span>Madurai</span>
+              <span>Tamil Nadu, India</span>
             </div>
           </div>
         </motion.div>

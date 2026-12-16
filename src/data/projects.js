@@ -24,51 +24,37 @@ import formsApprovalImage from '../../images/form3.jpeg';
 export const projects = [
   {
     id: 'inboxai',
-    title: 'InboxAI',
-    subtitle: 'Intelligent Email Triage Dashboard',
-    category: 'Java Backend / AI Integration',
+    title: 'SmartMail',
+    subtitle: 'GraphSCRIBE - AI-Powered Email Assistant',
+    category: 'Backend / Generative AI',
     images: [
-      { src: inboxDashboardImage, alt: 'InboxAI email triage dashboard with analyzed messages' },
-      { src: inboxTriageImage, alt: 'InboxAI email analysis and suggested response' },
-      { src: inboxReplyImage, alt: 'InboxAI assistant showing a generated email reply' }
+      { src: inboxDashboardImage, alt: 'SmartMail email workspace with analyzed messages' },
+      { src: inboxTriageImage, alt: 'SmartMail email analysis and suggested response' },
+      { src: inboxReplyImage, alt: 'SmartMail assistant showing a generated email reply' }
     ],
     priority: 1,
     featured: true,
-    status: 'Completed',
+    status: 'Implemented',
     categories: ['Java & Backend', 'AI & Machine Learning', 'Full Stack'],
-    problem: 'Customer-support agents receive large numbers of emails. High email volume can cause agent fatigue, misinterpretation of customer tone and unnecessary escalations.',
-    description: 'A web application using Java and Spring Boot that authenticates with Zoho Mail through OAuth 2.0, retrieves and stores emails in MySQL, and uses the Gemini API for tone classification, email summarization and suggested reply generation.',
+    problem: 'Email information is fragmented across messages and threads, making it difficult to find related context, identify follow-up work, and prepare evidence-grounded replies.',
+    description: 'An AI-powered email assistant built with Spring Boot, Python, MySQL, and Neo4j. It imports Zoho Mail through OAuth 2.0, classifies messages, retrieves related email context with GraphRAG, and prepares cited reply drafts with a four-agent CrewAI service.',
     implementation: [
-      'Developed a web application using Java and Spring Boot.',
-      'The application authenticates with Zoho Mail through OAuth 2.0.',
-      'Emails are retrieved and stored in MySQL.',
-      'The Gemini API processes emails to provide tone classification, summarization, and suggested reply generation.',
-      'The dashboard displays tone, summary, and suggested reply before an agent opens or responds to an email.',
-      'The objective is to reduce per-email decision time and help agents understand customer context.'
+      'Connects to Zoho Mail with OAuth 2.0, automatically refreshes access tokens, and imports message content into MySQL; CSV import is also supported.',
+      'Classifies and extracts email details, including action items and meeting proposals, using configurable model providers and local triage rules.',
+      'Optionally indexes messages in Neo4j with embeddings, vector search, and graph relationships for FlatRAG and GraphRAG retrieval.',
+      'A Python FastAPI sidecar coordinates four CrewAI roles: triage, graph research, reply drafting, and tone review.',
+      'The React workspace and Spring mailbox support message review, cited reply drafts, mailbox questions, graph exploration, analytics, and meeting proposals.',
+      'Reply drafts include source citations and are for review and copying; the application does not send email or create events in an external calendar.',
+      'Includes health checks, request timeouts, retries, response and source validation, and fallback to Java reply generation when the sidecar is unavailable.'
     ],
-    additionalWork: 'Adapted the OAuth 2.0 and LLM integration pipeline into a webhook-based Zoho Cliq bot for the Zoho Cliqtrix competition.',
-    researchExtension: {
-      description: 'Final-year project research direction includes extending a vector-based retrieval pipeline.',
-      features: [
-        'Hybrid BM25 keyword retrieval and vector retrieval',
-        'Multi-issue email splitting',
-        'Confidence gating',
-        'Grounding generated responses in similar resolved support tickets'
-      ],
-      proposedTech: ['Spring Boot', 'MySQL', 'Apache Lucene', 'Gemini models/embeddings'],
-      dataset: 'Bitext customer support data — 26,872 question-and-answer pairs',
-      metrics: ['MRR', 'Recall@K', 'RAGAS metrics'],
-      status: 'Proposed / In Development'
-    },
-    technologies: ['Java', 'Spring Boot', 'Spring Data JPA', 'Hibernate ORM', 'JPA Entities & Mappings', 'JpaRepository', 'MySQL', 'Thymeleaf', 'Zoho Mail API', 'OAuth 2.0', 'Gemini API', 'REST APIs'],
+    technologies: ['Java', 'Spring Boot', 'Python', 'FastAPI', 'CrewAI', 'MySQL', 'Neo4j', 'GraphRAG', 'RAG', 'Embeddings', 'Vector Search', 'Zoho Mail API', 'OAuth 2.0', 'REST APIs', 'React'],
     architectureFlow: [
       { label: 'Zoho Mail', icon: 'Mail' },
       { label: 'OAuth 2.0', icon: 'Shield' },
-      { label: 'Email Ingestion', icon: 'Download' },
-      { label: 'MySQL', icon: 'Database' },
-      { label: 'Gemini API', icon: 'Brain' },
-      { label: 'Tone / Summary / Reply', icon: 'MessageSquare' },
-      { label: 'Agent Dashboard', icon: 'Monitor' }
+      { label: 'Spring Boot + MySQL', icon: 'Database' },
+      { label: 'Neo4j GraphRAG', icon: 'GitBranch' },
+      { label: 'FastAPI + CrewAI', icon: 'Brain' },
+      { label: 'React Workspace', icon: 'Monitor' }
     ],
     github: 'https://github.com/akash-bj/smartmail-springboot',
     liveDemo: null,

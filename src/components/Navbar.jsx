@@ -72,7 +72,7 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a href="/UPD_RESUME.pdf" className="navbar__cta" download="UPD_RESUME.pdf">
+            <a href="/akash_resume.pdf" className="navbar__cta" download="Akash_B_J_Resume.pdf">
               <Download size={14} style={{ display: 'inline', verticalAlign: 'middle', marginRight: '4px' }} />
               Resume
             </a>
@@ -120,9 +120,9 @@ export default function Navbar() {
               </motion.a>
             ))}
             <a
-              href="/UPD_RESUME.pdf"
+              href="/akash_resume.pdf"
               className="btn btn--primary"
-              download="UPD_RESUME.pdf"
+              download="Akash_B_J_Resume.pdf"
               onClick={() => setMobileOpen(false)}
             >
               <Download size={14} />
