@@ -169,9 +169,7 @@ export default function Hero() {
           </div>
 
           <h1 className="hero__title">
-            Engineering ideas{' '}
-            <span className="hero__title-accent">into reality</span>
-            <span className="hero__title-dot">.</span>
+            Akash <span className="hero__title-accent">B J</span>
           </h1>
 
           <div className="hero__typing">
